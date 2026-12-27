@@ -21,6 +21,9 @@ import risk_sizing
 
 # Advisory sanity check only; core trading logic below is unchanged.
 _RISK_SLICE_SANITY = risk_sizing.slice_target(1.0, 1, cash_buffer=0.02)
+import strategy_notes
+
+_STRATEGY_SANITY = strategy_notes.slice_notional(1.0, 1)
 
 FAST_SPAN = 14
 SLOW_SPAN = 48
